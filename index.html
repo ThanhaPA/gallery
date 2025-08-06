@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gallery Home</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #4b0082;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    nav {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #4b0082;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #6a0dad;
+      text-decoration: underline;
+    }
+
+    .content {
+      max-width: 800px;
+      margin: 50px auto;
+      text-align: center;
+      padding: 20px;
+      background-color: white;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+    }
+
+    .display-link {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #4b0082;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    .display-link:hover {
+      background-color: #6a0dad;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to the Art Gallery</h1>
+  </header>
+
+  <nav>
+    <a href="art-display.html">Browse Art</a>
+    <a href="login.html">Logout</a>
+  </nav>
+
+  <div class="content">
+    <p>Explore our handpicked selection of artworks.</p>
+    <a class="display-link" href="art-display.html">Go to Art Display Page</a>
+  </div>
+
+</body>
+</html>

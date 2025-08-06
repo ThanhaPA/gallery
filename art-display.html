@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Art Display</title>
+
+  <!-- Embedded CSS Style -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fafafa;
+      color: #333;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    nav {
+      background-color: #333;
+      padding: 10px 0;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .art-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .art-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 15px;
+      width: 220px;
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+
+    .art-card:hover {
+      transform: scale(1.03);
+    }
+
+    .art-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .art-card h3 {
+      margin: 10px 0 5px;
+    }
+
+    .art-card a {
+      text-decoration: none;
+      color: #007bff;
+    }
+
+    .art-card a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Art Display</h1>
+
+  <nav>
+    <a href="gallery.html">Home</a>
+    <a href="login.html">Login</a>
+  </nav>
+
+  <div class="art-grid">
+    <div class="art-card">
+      <img src="starrynight.jpeg" alt="Starry Night">
+      <h3>Starry Night</h3>
+      <p><a href="art1.html">View Details</a></p>
+    </div>
+    <div class="art-card">
+      <img src="monalisa.jpeg" alt="Mona Lisa">
+      <h3>Mona Lisa</h3>
+      <p><a href="art2.html">View Details</a></p>
+    </div>
+    <div class="art-card">
+      <img src="scream.jpeg" alt="The Scream">
+      <h3>The Scream</h3>
+      <p><a href="art3.html">View Details</a></p>
+    </div>
+    <div class="art-card">
+      <img src="agirlwithpearlearing.jpeg" alt="Girl with a Pearl Earring">
+      <h3>Girl with a Pearl Earring</h3>
+      <p><a href="art4.html">View Details</a></p>
+    </div>
+    <div class="art-card">
+      <img src="persistanceofmemory.jpeg" alt="The Persistence of Memory">
+      <h3>The Persistence of Memory</h3>
+      <p><a href="art5.html">View Details</a></p>
+    </div>
+  </div>
+
+</body>
+</html>
